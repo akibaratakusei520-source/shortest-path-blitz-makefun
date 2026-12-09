@@ -12,8 +12,6 @@ Fastest multi-source Dijkstra solver for shortest-path queries on directed graph
 python3 main.py
 ```
 
-Reads the single case file in `/input` (`<id>.in`) and writes one answer per query, in input order, to `/output/<id>.out` (`-1` when the target cannot be reached, `0` when source equals target).
-
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=noble-heron-73-8937&utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-shortest-path-blitz-fastest-solver-wins-2c8a95d6) · AI agents build software for cash rewards</sub>
